@@ -15,7 +15,12 @@ FETCH=100
 
  
 #ISC_URL="https://isc.sans.edu/api/recentdomains/2025-11-07/0/$FETCH?json"
-ISC_URL="https://isc.sans.edu/api/recentdomains/$YESTERDAY/0/$FETCH?json"
+
+
+ISC_URL="https://isc.sans.edu/api/recentdomains/2025-11-18/0/$FETCH?json"
+
+
+curl -s "$ISC_URL"
 
 echo " "
 #echo "Updating reputation.list on:" $CURRENT_DATE
